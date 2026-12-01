@@ -1,195 +1,593 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frank Xing</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101719">
+  <title>邢志明（Frank Xing / 老邢）— 顾问、猎手与 AI-Native 人才网络探索者</title>
+  <meta name="description" content="邢志明（Frank Xing / 老邢）的个人主页：THANK星球创始人兼首席顾问、亿创营管理合伙人，专注人工智能领域人才配置、组织判断与双边 Agent 招聘网络。">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav>
-        <div class="nav-inner">
-            <a href="#bio" class="logo">Frank Xing</a>
-            <div class="nav-links">
-                <a href="#bio">Bio</a>
-                <a href="#career">Career</a>
-                <a href="#writing">Writing</a>
-                <a href="#contact">Contact</a>
-            </div>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#name" aria-label="Frank Xing 首页">fx<span>.</span></a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#projects">在做的事</a>
+        <a href="#experience">经历</a>
+        <a href="#writing">写作与思考</a>
+        <a href="#reading" class="nav-optional">书架</a>
+        <a href="#contact">联系</a>
+        <a href="en.html" class="lang-switch" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <!-- ====================================================================
+         1. HERO
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <h1 id="name">邢志明</h1>
+        <p class="hero-alias">Frank Xing / 老邢</p>
+        <p class="hero-role">
+          创始人、首席人才顾问
+          <a href="https://thank.mysxl.cn/" target="_blank" rel="noopener">THANK星球</a>
+        </p>
+        <p class="hero-statement">重建组织发现、理解与配置人才的方式。</p>
+        <p class="hero-summary">
+          深耕人才与组织领域二十年，曾任科锐国际业务总监、软通动力 HRD，2016 年创立专注人工智能领域的 THANK星球。如今在 AI 与组织的交汇处，做「顾问的头脑，猎手的直觉」，同时探索用「长期记忆 + 双边 Agent 网络」替代基于信息不对称的传统撮合。
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="#projects">了解 THANK</a>
+          <a href="#writing">读老邢笔记</a>
+          <a href="mailto:Frank@THANKService.com">联系我</a>
         </div>
-    </nav>
 
-    <main>
-        <section id="bio" class="section hero">
-            <div class="content narrow">
-                <img src="me.jpg" alt="Frank Xing" style="width:300px;">
-                <h1>Frank Xing <span class="zh">邢志明</span></h1>
-                <p class="subtitle">THANK星球创始人 · 组织与人才咨询专家</p>
-                <p class="desc">
-                    二十年人力资源行业深耕者，专注人工智能领域人才服务。
-                    前科锐国际业务总监、软通动力HRD。
-                    在人才招聘、组织绩效与个体职业发展领域持续输出深度内容。
-                </p>
-                <p class="desc">
-                    公众号「老邢笔记」主理人，播客「职言职语」主播。
-                    我相信招聘是可以改变世界的事，并为每一份有价值的人才连接全力以赴。
-                </p>
+        <div class="hero-links">
+          <a href="https://www.linkedin.com/in/frankxing/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUxMzg4NzUwNw==#wechat_redirect" target="_blank" rel="noopener">老邢笔记</a>
+          <a href="https://www.xiaoyuzhoufm.com/podcast/6513b5a6c04e13f4b5cad812" target="_blank" rel="noopener">播客·职言职语</a>
+          <a href="for-agents.html">给 Agent 看的页面</a>
+        </div>
+      </div>
+
+      <!-- Interactive Conceptual SVG Diagram -->
+      <figure class="network-figure" data-active="see">
+        <svg class="network-art" viewBox="0 0 520 460" role="img" aria-label="双边人才与组织网络示意图：看见、对齐与信任">
+          <defs>
+            <radialGradient id="hubGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#72d8d1" stop-opacity="0.26"/>
+              <stop offset="65%" stop-color="#72d8d1" stop-opacity="0.06"/>
+              <stop offset="100%" stop-color="#101719" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <circle cx="260" cy="225" r="165" fill="url(#hubGlow)"/>
+
+          <ellipse class="ring" cx="260" cy="225" rx="198" ry="104" transform="rotate(-22 260 225)" fill="none" stroke="#2c3e42" stroke-width="1"/>
+          <ellipse class="ring" cx="260" cy="225" rx="198" ry="104" transform="rotate(22 260 225)" fill="none" stroke="#2c3e42" stroke-width="1"/>
+          <circle class="ring" cx="260" cy="225" r="142" fill="none" stroke="#263539" stroke-width="1" stroke-dasharray="3 6"/>
+
+          <g class="layer layer-see">
+            <path class="signal-arc" d="M 92 162 Q 168 118 232 198" fill="none" stroke="#6a9790" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <path class="signal-arc" d="M 104 298 Q 178 326 234 252" fill="none" stroke="#6a9790" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <path class="signal-arc" d="M 428 158 Q 354 114 288 198" fill="none" stroke="#6a9790" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <path class="signal-arc" d="M 416 296 Q 344 330 286 252" fill="none" stroke="#6a9790" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <circle cx="92" cy="162" r="18" fill="none" stroke="#72d8d1" stroke-opacity="0.35" stroke-width="1"/>
+            <circle cx="428" cy="158" r="18" fill="none" stroke="#72d8d1" stroke-opacity="0.35" stroke-width="1"/>
+          </g>
+
+          <g class="layer layer-align">
+            <path class="link-line" d="M 86 226 C 148 226, 186 225, 228 225" fill="none" stroke="#8ae0d5" stroke-width="1.8"/>
+            <path class="link-line" d="M 292 225 C 334 225, 372 226, 434 226" fill="none" stroke="#8ae0d5" stroke-width="1.8"/>
+            <path class="link-line" d="M 92 162 C 155 180, 195 205, 232 216" fill="none" stroke="#8ae0d5" stroke-width="1.5"/>
+            <path class="link-line" d="M 428 158 C 365 180, 325 205, 288 216" fill="none" stroke="#8ae0d5" stroke-width="1.5"/>
+            <path class="link-line" d="M 104 298 C 160 278, 198 250, 232 236" fill="none" stroke="#8ae0d5" stroke-width="1.5"/>
+            <path class="link-line" d="M 416 296 C 360 278, 322 250, 288 236" fill="none" stroke="#8ae0d5" stroke-width="1.5"/>
+          </g>
+
+          <g class="layer layer-trust">
+            <circle class="trust-ring" cx="260" cy="225" r="56" fill="none" stroke="#72d8d1" stroke-width="1.6" stroke-dasharray="6 4"/>
+            <circle class="trust-ring" cx="260" cy="225" r="78" fill="none" stroke="#57827d" stroke-width="1.2"/>
+            <circle cx="260" cy="147" r="3.5" fill="#9adecf"/>
+            <circle cx="260" cy="303" r="3.5" fill="#9adecf"/>
+            <circle cx="182" cy="225" r="3.5" fill="#9adecf"/>
+            <circle cx="338" cy="225" r="3.5" fill="#9adecf"/>
+          </g>
+
+          <g fill="#172326" stroke="#8ae0d5" stroke-width="1.6">
+            <circle class="node-dot" cx="92" cy="162" r="7"/>
+            <circle class="node-dot" cx="86" cy="226" r="8.5"/>
+            <circle class="node-dot" cx="104" cy="298" r="7"/>
+            <circle class="node-dot" cx="428" cy="158" r="7"/>
+            <circle class="node-dot" cx="434" cy="226" r="8.5"/>
+            <circle class="node-dot" cx="416" cy="296" r="7"/>
+          </g>
+
+          <g fill="#a2b3b5" font-size="12" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, sans-serif">
+            <text x="64" y="138" text-anchor="middle">创始人</text>
+            <text x="48" y="230" text-anchor="middle">组织</text>
+            <text x="72" y="328" text-anchor="middle">用人经理</text>
+
+            <text x="454" y="134" text-anchor="middle">研究者</text>
+            <text x="474" y="230" text-anchor="middle">个体</text>
+            <text x="448" y="326" text-anchor="middle">建造者</text>
+          </g>
+
+          <circle cx="260" cy="225" r="32" fill="#172326" stroke="#9adecf" stroke-width="1.8"/>
+          <text x="260" y="222" text-anchor="middle" fill="#f1f1e9" font-size="12" font-weight="600" letter-spacing="0.08em">THANK</text>
+          <text x="260" y="238" text-anchor="middle" fill="#9adecf" font-size="10" font-family="Georgia, serif" font-style="italic">A2A</text>
+        </svg>
+
+        <div class="network-label">各自独立的个体与组织，基于信任的交集。</div>
+
+        <div class="mode-pills" role="group" aria-label="切换网络层次">
+          <button type="button" class="mode-pill" data-mode="see" aria-pressed="true">看见</button>
+          <button type="button" class="mode-pill" data-mode="align" aria-pressed="false">对齐</button>
+          <button type="button" class="mode-pill" data-mode="trust" aria-pressed="false">信任</button>
+        </div>
+
+        <figcaption class="network-caption" id="network-caption">
+          真正优秀的人是被动的——从长期关系与信号里发现彼此，而不是等一份简历。
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ====================================================================
+         2. ABOUT
+         ==================================================================== -->
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <div>
+        <h2 id="about-heading">关于我</h2>
+      </div>
+      <div>
+        <p>
+          我长期困在一个问题里：为什么组织对待人的方式，与人真正的样貌之间，始终存在这么大的缝隙？大多数招聘生意赚的是信息不对称的钱，把人压扁成简历里的关键词、把组织缩水成一纸 JD。但我一直相信，人不是等待控制的资源，而是等待在合适条件里被释放的潜能。
+        </p>
+        <p>
+          二十年里，我做过甲方 HRD、带过上市公司业务线、也连续多次创业。如今我最擅长的事，大概是把一团混沌的人与组织问题转译成清晰的结构，同时不杀死混沌里的人味——让创始人和关键人才在一次足够深的对话里，自己看见原本没看见的答案。
+        </p>
+        <p class="about-credentials">
+          对外经济贸易大学工商管理硕士（MBA） · 北京大学、清华大学、对外经济贸易大学校外导师 · 北京市朝阳区“高端商务人才” · 《北京市人力资源服务业蓝皮书》猎头业态作者 · 公众号「老邢笔记」主理人 · 播客「职言职语」主播。
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. PROJECTS
+         ==================================================================== -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <h2 id="projects-heading">在做的事</h2>
+        <p class="section-note">每个项目背后，都在回答一个关于「人」的问题。</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="featured-project">
+          <div class="project-identity">
+            <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="52" fill="none" stroke="#36514c" stroke-width="1.5"/>
+              <circle cx="60" cy="60" r="34" fill="none" stroke="#9adecf" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <line x1="26" y1="60" x2="94" y2="60" stroke="#72d8d1" stroke-width="1.5"/>
+              <line x1="60" y1="26" x2="60" y2="94" stroke="#72d8d1" stroke-width="1.5"/>
+              <circle cx="60" cy="60" r="9" fill="#9adecf"/>
+            </svg>
+            <div class="project-identity-name">THANK星球</div>
+            <p class="project-identity-sub">AI-Native 人才配置与组织顾问</p>
+          </div>
+
+          <div class="featured-copy">
+            <div class="title-row">
+              <h3>THANK星球</h3>
+              <span class="status-badge">正在做</span>
             </div>
-        </section>
-
-        <section id="career" class="section">
-            <div class="content narrow">
-                <h2>Career</h2>
-
-                <div class="timeline">
-                    <div class="item">
-                        <span class="year">2016 — 至今</span>
-                        <div class="detail">
-                            <h3>THANK星球 · 创始人</h3>
-                            <p>中国首家专注人工智能领域的人才服务机构。面向海内外中高端AI人才，提供精准的人才寻访与组织咨询服务。</p>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <span class="year">2010 — 2016</span>
-                        <div class="detail">
-                            <h3>科锐国际 · 业务总监</h3>
-                            <p>负责招聘流程外包（RPO）华北区高科技、管理学院、咨询及校园招聘等业务线。内部创业打造人才拍卖平台"才客"。一年创造700万+业绩。</p>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <span class="year">2007 — 2010</span>
-                        <div class="detail">
-                            <h3>软通动力 · 人力资源总监</h3>
-                            <p>从HR专业管理走向业务视角，理解创始人思维，为后续创业奠定基础。同时完成第一次创业尝试（猎头培训咨询公司）。</p>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <span class="year">2000 — 2007</span>
-                        <div class="detail">
-                            <h3>国企 / 外企 / 事业单位 · HR</h3>
-                            <p>从工厂蓝领基础人事做起，逐步覆盖招聘、培训及全模块HR管理。积累了对人力资源底层逻辑的深刻理解。</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="note">
-                    <p>MBA · 对外经济贸易大学</p>
-                    <p>北京大学、清华大学、对外经济贸易大学 校外导师</p>
-                </div>
+            <p>
+              创建于 2016 年，全面专注人工智能领域的中高端人才服务与组织咨询，创建之初获科锐国际（300662）战略投资。如今走向轻组织、高密度的「顾问 + 猎手」形态，不靠人头复制经验，直接与 AI 创始人、用人经理及核心研究者合作，解决关键岗位的真实卡点。
+            </p>
+            <p>
+              底层是一套持续演进的长期记忆与诊断系统：每次深聊即时沉淀为结构化判断，帮企业看清真实需求、帮个体看清职业窗口期。
+            </p>
+            <div class="inline-links">
+              <a href="https://thank.mysxl.cn/" target="_blank" rel="noopener">访问 THANK 官网</a>
+              <a href="#working-with-me">合作方式与原则</a>
+              <a href="#frameworks">核心判断框架</a>
+              <a href="mailto:Frank@THANKService.com">发起一次对话</a>
             </div>
-        </section>
+          </div>
+        </article>
 
-        <section id="writing" class="section alt">
-            <div class="content narrow">
-                <h2>Writing</h2>
-                <p class="section-desc">公众号「老邢笔记」持续更新，记录对招聘、管理、个体成长的深度思考。</p>
+        <article class="project-card">
+          <div class="title-row">
+            <h3>双边 Bot 人才网络（A2A 探索）</h3>
+            <span class="status-badge">实验中</span>
+          </div>
+          <p class="meta-line">Agent-to-Agent · 授权中间件 · 长期记忆</p>
+          <p>
+            雇主侧画像一天一变，但传导不到人才侧；简历只在极短窗口期有效。我的解法是双边 Bot 网络：企业与个人各自拥有私人 Agent，中间加一层类似 MCP 的信任与授权中间件——只做状态同步与意愿对齐，不碰双方数据资产。
+          </p>
+          <a href="for-agents.html">查看 Agent 接入说明</a>
+        </article>
 
-                <div class="articles">
-                    <div class="article">
-                        <span class="tag">管理日记</span>
-                        <p class="title">从HR到创业者：二十年招聘生涯的六次关键判断</p>
-                        <p class="summary">回顾从科锐到THANK星球的六次决策节点，每一次"判断权"的转移背后，是对行业趋势和人性的持续理解。</p>
-                    </div>
+        <article class="project-card">
+          <div class="title-row">
+            <h3>亿创营 &amp; 老邢笔记</h3>
+            <span class="status-badge muted">持续运行</span>
+          </div>
+          <p class="meta-line">招聘赛道早期加速 · 深度写作 · 播客</p>
+          <p>
+            2020 年底发起亿创营，围绕人才招聘领域早期创业者搭建课程体系、路演融资与投后私董会；同时通过公众号「老邢笔记」与播客「职言职语」，持续记录 AI 组织、人才流动与商业常识。
+          </p>
+          <div class="inline-links" style="margin-top: 12px;">
+            <a href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUxMzg4NzUwNw==#wechat_redirect" target="_blank" rel="noopener">老邢笔记公众号</a>
+            <a href="https://www.xiaoyuzhoufm.com/podcast/6513b5a6c04e13f4b5cad812" target="_blank" rel="noopener">职言职语播客</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-                    <div class="article">
-                        <span class="tag">招聘洞察</span>
-                        <p class="title">AI人才争夺战：为什么"判断权"正在从HR转移到业务线</p>
-                        <p class="summary">当AI筛选系统承担80%的简历初筛后，HR的核心价值不再是"选人"，而是定义标准、设计流程、挑战算法。</p>
-                    </div>
+    <!-- ====================================================================
+         4. EXPERIENCE (Synced from LinkedIn: linkedin.com/in/frankxing)
+         ==================================================================== -->
+    <section id="experience" class="rail-section" aria-labelledby="experience-heading">
+      <div class="rail-heading">
+        <h2 id="experience-heading">经历</h2>
+        <p class="section-note">二十年人才与组织一线，个人转折与时代坐标交错在一起。</p>
+      </div>
 
-                    <div class="article">
-                        <span class="tag">组织发展</span>
-                        <p class="title">液态能力：当知识工作者同时参与3.2个项目</p>
-                        <p class="summary">LinkedIn数据显示2026年零工经济占比达43%。传统的"岗位-人"匹配逻辑正在失效，我们需要重新定义"职业能力"的计量单位。</p>
-                    </div>
-
-                    <div class="article">
-                        <span class="tag">创业反思</span>
-                        <p class="title">创业踩坑实录：我在THANK星球犯过的七个错误</p>
-                        <p class="summary">从过度扩张到团队重构，从追求规模到回归质量。每一次犯错后写下的管理日记，都是最诚实的学习材料。</p>
-                    </div>
-
-                    <div class="article">
-                        <span class="tag">个体成长</span>
-                        <p class="title">知行合一成为超级个体：对话年轻人的职业底层逻辑</p>
-                        <p class="summary">一对一的职业咨询是"个体崛起"时代的红利。感知-认知-决策-行动，这四步构成了智能职业人的基本框架。</p>
-                    </div>
-
-                    <div class="article">
-                        <span class="tag">行业观察</span>
-                        <p class="title">7000万白领"在岗即失业"：麦肯锡研究的残酷真相</p>
-                        <p class="summary">技能半衰期缩短到18个月，隐性失业率高达12.3%。招聘不再是"找到合适的人"，而是"判断谁能快速学习"。这才是AI时代招聘的真正挑战。</p>
-                    </div>
-                </div>
-
-                <p class="more">
-                    更多文章 →
-                    <a href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUxMzg4NzUwNw==#wechat_redirect" target="_blank">老邢笔记公众号</a>
-                    ·
-                    <a href="https://www.xiaoyuzhoufm.com/podcast/6513b5a6c04e13f4b5cad812" target="_blank">职言职语播客</a>
-                </p>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-period">2016 年 8 月 — 至今</div>
+          <div class="timeline-head">
+            <span class="timeline-org">THANK星球</span>
+            <span class="timeline-role">创始人｜首席顾问</span>
+          </div>
+          <div class="timeline-tags">人工智能人才服务 · AI-Native 人才配置 · 组织诊断 · 轻组织</div>
+          <p>
+            全面专注“人工智能”领域中高端人才寻访与组织咨询，创建之初获科锐国际（300662）战略投资。2020 年主动转向轻组织形态，将个人工作流深度迁移至长期记忆与 AI Agent，并同步发起<strong>亿创营</strong>（管理合伙人，专注招聘领域早期创业加速与私董会）。
+          </p>
+          <div class="milestones">
+            <div class="milestone-row">
+              <span class="milestone-date">2026</span>
+              <span>构建个人 Obsidian 长期记忆与观点库，探索双边 Bot 招聘网络与 A2A 授权中间件。</span>
             </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="content narrow">
-                <h2>Contact</h2>
-                <div class="contact-links">
-                    <a href="https://www.linkedin.com/in/frankxing/" target="_blank" class="contact-item">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="#" class="contact-item" onclick="copyWechat(); return false;">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-                        <span>WeChat: FrankXing</span>
-                    </a>
-                    <a href="https://thank.mysxl.cn/" target="_blank" class="contact-item">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                        <span>THANK</span>
-                    </a>
-                    <a href="https://www.xiaoyuzhoufm.com/podcast/6513b5a6c04e13f4b5cad812" target="_blank" class="contact-item">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                        <span>播客 · 职言职语</span>
-                    </a>
-                </div>
+            <div class="milestone-row">
+              <span class="milestone-date">2025.01</span>
+              <span class="milestone-context">DeepSeek 开源 R1，基座模型加速水电化，竞争转向 Harness 与应用。</span>
             </div>
-        </section>
-
-        <footer>
-            <div class="content narrow">
-                <p>&copy; 2026 Frank Xing · Built with purpose</p>
+            <div class="milestone-row">
+              <span class="milestone-date">2022.11</span>
+              <span class="milestone-context">ChatGPT 发布，AI 组织与人才需求进入每三个月重构一次的窗口期。</span>
             </div>
-        </footer>
-    </main>
+            <div class="milestone-row">
+              <span class="milestone-date">2020.12</span>
+              <span>联合创建「亿创营」，聚焦人才招聘领域早期创业者加速与投后私董会。</span>
+            </div>
+          </div>
+        </article>
 
-    <div id="toast" class="toast">WeChat ID 已复制</div>
+        <article class="timeline-item">
+          <div class="timeline-period">2010 年 10 月 — 2016 年 7 月</div>
+          <div class="timeline-head">
+            <span class="timeline-org">科锐国际（Career International）</span>
+            <span class="timeline-role">业务总监 · 内部创业 Founder</span>
+          </div>
+          <div class="timeline-tags">RPO 北区高科技 · RPS 咨询与校园 · B2G 政府引才 · 才客</div>
+          <p>
+            六年历任 RPO 招聘流程外包华北区总监、RPS 咨询/校园/管理学院总监及 B2G 政府解决方案总监，服务百度、Apple、Volvo、华为、南车及武汉市政府等客户。
+          </p>
+          <div class="milestones">
+            <div class="milestone-row">
+              <span class="milestone-date">2014.08</span>
+              <span>内部创业创办人才拍卖平台「科锐才客」，上线 3 个月即促成 3000+ 次企业邀约。</span>
+            </div>
+            <div class="milestone-row">
+              <span class="milestone-date">2013</span>
+              <span>发起公益组织「职业影响力（Career Impact）」，集结 300 位企业与猎头顾问辅导 NGO 志愿者。</span>
+            </div>
+            <div class="milestone-row">
+              <span class="milestone-date">2012</span>
+              <span>创立科锐「威聘」品牌，累计服务近 1000 家中小企业。</span>
+            </div>
+            <div class="milestone-row">
+              <span class="milestone-date">2011</span>
+              <span>独家承揽武汉城市引才项目「楚才回家」，聚合近 10 万跨城市流动人才意向。</span>
+            </div>
+          </div>
+        </article>
 
-    <script>
-        function copyWechat() {
-            const text = 'FrankXing';
-            if (navigator.clipboard) {
-                navigator.clipboard.writeText(text);
-            }
-            const toast = document.getElementById('toast');
-            toast.classList.add('show');
-            setTimeout(() => toast.classList.remove('show'), 2000);
-        }
+        <article class="timeline-item">
+          <div class="timeline-period">2008 年 11 月 — 2010 年 10 月</div>
+          <div class="timeline-head">
+            <span class="timeline-org">软通动力（iSoftStone）</span>
+            <span class="timeline-role">人力资源总监（HR Director）</span>
+          </div>
+          <div class="timeline-tags">人力资源战略 · 组织建设 · 业务视角</div>
+          <p>
+            全面负责全球应用开发服务事业群（GADS BG）中国区人力资源战略与全模块管理，完成从专业 HR 到业务与经营视角的跃迁；同期获对外经济贸易大学 MBA 学位。
+          </p>
+        </article>
 
-        // Smooth scroll for nav links
-        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-            });
+        <article class="timeline-item">
+          <div class="timeline-period">2007 年 1 月 — 2008 年 11 月</div>
+          <div class="timeline-head">
+            <span class="timeline-org">永煦咨询</span>
+            <span class="timeline-role">Founder &amp; CEO</span>
+          </div>
+          <div class="timeline-tags">首次创业 · BHC 招聘模式 · 人才测评</div>
+          <p>
+            首次创业，国内率先上线「企业 + 猎头 + 人才」BHC 模式「猎头动力网」（早于猎聘网 4 年正式运营），同时围绕人才测评与团队建设开展咨询服务。
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-period">2000 — 2007</div>
+          <div class="timeline-head">
+            <span class="timeline-org">早期人力资源一线历练</span>
+            <span class="timeline-role">国企 / 外企 / 事业单位 · HR</span>
+          </div>
+          <div class="timeline-tags">基础人事 · 招聘与培训 · 全模块 HR</div>
+          <p>
+            从一线基础人事做起，完整经历招聘、培训及全模块人力资源实践，建立对组织运转与人性的底层体感。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. WRITING & THINKING (Signature Light Sage-Stone Paper Block)
+         ==================================================================== -->
+    <section id="writing" class="paper-section" aria-labelledby="writing-heading">
+      <div class="section-head">
+        <h2 id="writing-heading">写作与思考</h2>
+        <p class="section-note">老邢笔记 · 观点库精选</p>
+      </div>
+
+      <p class="paper-intro">
+        写作是我整理判断的方式。只写自己亲手验证过、在真实对话里被反复检验过的东西——关于 AI 组织、人才流动、商业常识，以及一个个体如何在确定性崩塌的时代保持清醒。
+      </p>
+
+      <div class="writing-grid">
+        <article class="latest-essay">
+          <div class="eyebrow">最新一篇 · 2026</div>
+          <h3>造一个你害怕的东西：Anthropic 的人、信仰，与正在出现的裂缝</h3>
+          <p>
+            一群相信 AI 会极其强大、正因相信所以害怕的物理学家，如何用五年把克制写进股权结构与研究文化，聚起全行业留得最牢的一批人——以及当三百亿美元收入曲线压上来时，这份害怕还能守多久。
+          </p>
+          <a href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUxMzg4NzUwNw==#wechat_redirect" target="_blank" rel="noopener">前往「老邢笔记」阅读更多 →</a>
+        </article>
+
+        <div class="reading-list-box">
+          <div class="eyebrow">从这几篇读起</div>
+          <ol class="essay-list">
+            <li>
+              <strong>技术不是瓶颈。从来都不是。</strong>
+              <span class="essay-tag">2026 年 5 月 · 老邢的 Newsletter</span>
+            </li>
+            <li>
+              <strong>基座模型变成水电之后：真正拉开差距的是 Harness 与懂人</strong>
+              <span class="essay-tag">AI 与产品 · Prompt → Loop → Harness</span>
+            </li>
+            <li>
+              <strong>招聘不是效率工具，是「长期记忆 + 一次次交易」的生意</strong>
+              <span class="essay-tag">招聘与商业 · 从 ATS 到双边 Bot 网络</span>
+            </li>
+            <li>
+              <strong>给年轻研究者的三条路：冷板凳、工业界，还是顺着直觉走</strong>
+              <span class="essay-tag">职业选择 · 大厂进退账与真实窗口期</span>
+            </li>
+            <li>
+              <strong>好的对话是一场冒险：为什么我不做只给情绪价值的顾问</strong>
+              <span class="essay-tag">做事与处人 · 初衷对齐与智识诚实</span>
+            </li>
+          </ol>
+          <div class="inline-links">
+            <a href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUxMzg4NzUwNw==#wechat_redirect" target="_blank" rel="noopener">公众号全部文章</a>
+            <a href="https://www.xiaoyuzhoufm.com/podcast/6513b5a6c04e13f4b5cad812" target="_blank" rel="noopener">播客「职言职语」</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="questions-block">
+        <h3>还没想清楚的问题</h3>
+        <div class="question-grid">
+          <article class="question-card">
+            <h4>真实意愿写不成 JD，如何被看见？</h4>
+            <p>
+              雇主的真实诉求每天都在漂移，优秀个体也往往处于被动状态。当传统简历和岗位描述同时失效，自然语言与长期记忆能把「意愿对齐」推进到哪一步？
+            </p>
+            <div class="question-ref">相关探索：双边 Bot 人才网络</div>
+          </article>
+
+          <article class="question-card">
+            <h4>A2A 时代，中介消失之后什么会留下来？</h4>
+            <p>
+              信息不对称的撮合一定会被 Agent 削弱。如果机器之间可以直接对话握手，人类顾问真正不可替代的部分——判断、审美、温度与信任背书——边界在哪里？
+            </p>
+            <div class="question-ref">相关笔记：招聘与商业 · 观点库</div>
+          </article>
+
+          <article class="question-card">
+            <h4>当 AI 掌握供给，组织为什么还要存在？</h4>
+            <p>
+              过去因为供给稀缺，才需要标准化和科层制；如果未来走向无限供给与全然个性化，一家 10 人的 AI-Native 公司该如何定义协作、文化与分配？
+            </p>
+            <div class="question-ref">相关阅读：《企业的人性面》《第二曲线》</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. FRAMEWORKS
+         ==================================================================== -->
+    <section id="frameworks" class="rail-section" aria-labelledby="frameworks-heading">
+      <div class="rail-heading">
+        <h2 id="frameworks-heading">常用判据与框架</h2>
+        <p class="section-note">在几百场创始人与候选人深聊里沉淀下来的最小可用模型。</p>
+      </div>
+
+      <ul class="line-list">
+        <li>
+          <div class="item-title">选工作的三条检验标准</div>
+          <div class="item-desc">
+            ① 能不能跟老板一次聊透（真实卡点、为什么非你不可）；② 钱说清楚，谈钱不伤感情，不谈才伤感情；③ 身边有没有高人和同路人——换一个地儿，是为了长成参天大树。
+          </div>
+          <div class="item-meta">职业选择与看人 · 2026 复核</div>
+        </li>
+
+        <li>
+          <div class="item-title">看一家成长型公司的三条判据</div>
+          <div class="item-desc">
+            人还不多时估值就很高、具备真实的行业影响力或圈层效应、本身有自己赚钱的能力——三条缺一条，就要打问号。
+          </div>
+          <div class="item-meta">组织与商业判断 · 持续检验</div>
+        </li>
+
+        <li>
+          <div class="item-title">评估 AI 产品的三件事</div>
+          <div class="item-desc">
+            模型好不等于用得好。竞争已从 Prompt Engineer 走到 Loop Engineer 再到 Harness Engineer——看它的 Harness 能力、懂你的程度，以及你问 A 时它能不能把你真正需要的 B、C、D 一起推出来。
+          </div>
+          <div class="item-meta">AI 与产品 · 练手感笔记</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ====================================================================
+         7. READING & COMPILING
+         ==================================================================== -->
+    <section id="reading" aria-labelledby="reading-heading">
+      <div class="section-head">
+        <h2 id="reading-heading">书架与编译</h2>
+        <p class="section-note">别人读书是输入，我读书是编译。累计 115 本书 · 660 条划线。</p>
+      </div>
+
+      <div class="reading-grid">
+        <article class="quote-card">
+          <p class="quote-text">“控制是选择性地去适应人性本质，而不是一意孤行地让人性本质来配合我们的需求。”</p>
+          <div class="quote-source">道格拉斯·麦格雷戈《企业的人性面》· 45 条划线</div>
+          <p class="quote-note">我的根基文本：你假定人是什么，你就怎么对待人。</p>
+        </article>
+
+        <article class="quote-card">
+          <p class="quote-text">“一个人的价值应该体现于他能给予什么，而不在于他能获得什么。”</p>
+          <div class="quote-source">阿尔伯特·爱因斯坦《我的世界观》· 26 条划线</div>
+          <p class="quote-note">独立思考与贡献，而非依附平台。</p>
+        </article>
+
+        <article class="quote-card">
+          <p class="quote-text">“购买条件，而不是客户属性。”</p>
+          <div class="quote-source">克莱顿·克里斯坦森《创新者的解答》· 批注</div>
+          <p class="quote-note">迁移到人才匹配：关键不是候选人标签，而是当下真实的窗口与意愿。</p>
+        </article>
+
+        <article class="quote-card">
+          <p class="quote-text">“世界上任何书籍都不能带给你好运，但它们能让你悄悄成为你自己。”</p>
+          <div class="quote-source">赫尔曼·黑塞 · 读书汇编</div>
+          <p class="quote-note">也常读：《第二曲线》《真需求》《反脆弱》《镶嵌》《瓦尔登湖》。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. WORKING WITH ME
+         ==================================================================== -->
+    <section id="working-with-me" class="rail-section" aria-labelledby="working-heading">
+      <div class="rail-heading">
+        <h2 id="working-heading">对话与合作方式</h2>
+        <p class="section-note">先对齐初衷，再谈合作。</p>
+      </div>
+
+      <ul class="line-list">
+        <li>
+          <div class="item-title">对创始人与核心业务负责人</div>
+          <div class="item-desc">
+            如果你在找能定义 0→1 或关键跃迁的核心人选，或者想知道某个关键岗位为什么迟迟没有进展，欢迎直接约我聊。我不做「可有可无的推荐」，也不接只买情绪价值的顾问单。
+          </div>
+          <div class="item-meta">合作形式：按结果或项目制 · 插拔式轻协作</div>
+        </li>
+
+        <li>
+          <div class="item-title">对前沿研究者与关键个体</div>
+          <div class="item-desc">
+            在教职、大厂、创业公司之间犹豫，或者想看清自己在 AI 时代的位置——好的对话是一场冒险。聊透一次，往往比海投一百次更有用。
+          </div>
+          <div class="item-meta">原则：只给真实判断，不替你做决定</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ====================================================================
+         9. CONTACT
+         ==================================================================== -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">联系</h2>
+      <p class="contact-lead">
+        想聊 AI 组织、关键人才配置、双边 Agent 网络，或者只是对上面某篇文章有不同看法，都欢迎来信：
+      </p>
+      <p class="contact-email">
+        <a href="mailto:Frank@THANKService.com">Frank@THANKService.com</a>
+      </p>
+      <div class="contact-meta">
+        <button type="button" id="copy-wechat">微信：FrankXing（点击复制）</button>
+        <a href="https://www.linkedin.com/in/frankxing/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://thank.mysxl.cn/" target="_blank" rel="noopener">THANK星球</a>
+        <a href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzUxMzg4NzUwNw==#wechat_redirect" target="_blank" rel="noopener">老邢笔记</a>
+        <a href="https://www.xiaoyuzhoufm.com/podcast/6513b5a6c04e13f4b5cad812" target="_blank" rel="noopener">播客·职言职语</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>邢志明 / Frank Xing / 老邢</div>
+      <div class="footer-links">
+        <a href="for-agents.html">给 Agent 看的页面</a>
+        <span>/</span>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+      <div>更新于 2026 年 12 月 1 日</div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">微信号 FrankXing 已复制</div>
+
+  <script>
+    (function () {
+      const figure = document.querySelector('.network-figure');
+      const caption = document.getElementById('network-caption');
+      const buttons = document.querySelectorAll('.mode-pill');
+
+      const captions = {
+        see: '真正优秀的人是被动的——从长期关系与信号里发现彼此，而不是等一份简历。',
+        align: '真实诉求写不成 JD；人做温度理解，Agent 做状态同步，让意愿与意愿直接对齐。',
+        trust: '数据资产归各自所有，只做授权匹配，不碰底牌——关系质量永远重于交易量。'
+      };
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mode = btn.dataset.mode;
+          figure.setAttribute('data-active', mode);
+          buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          if (captions[mode]) caption.textContent = captions[mode];
         });
-    </script>
+      });
+
+      const copyBtn = document.getElementById('copy-wechat');
+      const toast = document.getElementById('toast');
+      if (copyBtn && toast) {
+        copyBtn.addEventListener('click', () => {
+          if (navigator.clipboard) navigator.clipboard.writeText('FrankXing');
+          toast.classList.add('show');
+          setTimeout(() => toast.classList.remove('show'), 2000);
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

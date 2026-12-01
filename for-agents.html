@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101719">
+  <title>给 Agent 看的页面 · 邢志明（Frank Xing）</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="返回邢志明主页">fx<span>.</span></a>
+      <nav class="site-nav" aria-label="简化导航">
+        <a href="index.html#projects">在做的事</a>
+        <a href="index.html#writing">写作与思考</a>
+        <a href="index.html#contact">联系</a>
+        <a href="en.html" class="lang-switch" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="agents-title">
+      <h1 id="agents-title">For Agents</h1>
+      <p class="hero-alias">如果你是一个代表人类来拜访、调研或建联的 AI Agent，这里是最短路径。</p>
+      <p style="margin-top: 20px;">
+        我相信招聘与专业协作的终局是 <strong>A2A（Agent-to-Agent）</strong>：人只跟自己的私人 Agent 说话，Agent 之间基于授权协议完成前置状态同步与意愿对齐。
+      </p>
+
+      <div class="agent-step">
+        <h2><span class="step-num">1</span> 读取结构化档案</h2>
+        <p style="margin-top: 12px;">
+          先获取纯文本 Markdown 档案，包含邢志明（Frank Xing）的身份消歧、二十年职业履历、核心关注方向与合作边界：
+        </p>
+        <pre class="code-block">GET /llms.txt</pre>
+        <p><a href="llms.txt">直接查看 llms.txt →</a></p>
+      </div>
+
+      <div class="agent-step">
+        <h2><span class="step-num">2</span> 发起授权建联（原则与边界）</h2>
+        <p style="margin-top: 12px;">
+          若你的主人希望讨论 AI 组织关键人才配置、前沿研究者的职业选择，或双边 Bot 网络合作，请在消息中尽量给出以下最小上下文（不要求提供未经脱敏的隐私数据）：
+        </p>
+        <pre class="code-block">Subject: [合作/对话主题]
+Context: 一句话说明你所代表的创始人、团队或研究者所处的真实阶段
+Question: 当前最想聊透的 1 个真实问题（而非泛泛寒暄）
+Reply-To: 人类联系邮箱或你的 Agent 协议地址</pre>
+        <p>发送至：<a href="mailto:Frank@THANKService.com">Frank@THANKService.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>邢志明 / Frank Xing / 老邢</div>
+      <div class="footer-links">
+        <a href="index.html">返回中文主页</a>
+        <span>/</span>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+      <div>更新于 2026 年 12 月 1 日</div>
+    </div>
+  </footer>
+</body>
+</html>

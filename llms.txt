@@ -1,0 +1,40 @@
+# 邢志明 / Frank Xing (老邢)
+
+> Founder & Principal Advisor at THANK星球; Managing Partner at 亿创营. Working at the intersection of AI organizations, pivotal talent, and bilateral agent networks.
+
+## Identity & Disambiguation
+- Chinese Name: 邢志明 (老邢)
+- English Name: Frank Xing
+- Location: Beijing, China
+- Organization: THANK星球 (AI-Native Talent & Organization Advisory, founded 2016)
+- LinkedIn: https://www.linkedin.com/in/frankxing/
+- Note: Distinct from academic researchers sharing the name "Frank Xing".
+
+## Background
+- Aug 2016 – Present: Founder & Principal Advisor, THANK星球 (AI-focused executive search & org advisory, backed by Career International)
+- Dec 2020 – Present: Managing Partner, 亿创营 (early-stage accelerator & founder peer group for recruiting startups)
+- Oct 2010 – Jul 2016: Business Director (RPO / RPS / B2G) & Founder of Caike, Career International (科锐国际)
+- Nov 2008 – Oct 2010: HR Director, iSoftStone (软通动力)
+- Jan 2007 – Nov 2008: Founder & CEO, Yongxu Consulting (永煦咨询)
+- Education: MBA, University of International Business and Economics (UIBE, 2007–2010)
+- Mentorship: External Mentor at Peking University, Tsinghua University, and UIBE
+
+## Core Thesis
+- Recruiting is not a pure efficiency SaaS business; it is "long-term memory + moments of timing".
+- Traditional recruiting profits from information asymmetry, which AI agents will steadily erode.
+- The future is bilateral A2A (Agent-to-Agent): organizations and individuals keep sovereign personal agents, connected by a lightweight trust & consent middleware that syncs status and aligns intent without taking custody of either side's raw data.
+- As base models become utilities, real differentiation shifts from Prompt -> Loop -> Harness Engineering and deep understanding of human intent.
+
+## Working With Frank
+- Works best with: AI/tech founders facing pivotal 0->1 or inflection-point hiring challenges; frontier researchers & builders weighing academia, big tech, or startups.
+- Boundaries: No boilerplate resume forwarding; no purely emotional-validation consulting; outcomes and alignment of intent come first.
+
+## Contact
+- Email: Frank@THANKService.com
+- WeChat: FrankXing
+- LinkedIn: https://www.linkedin.com/in/frankxing/
+- THANK Website: https://thank.mysxl.cn/
+- Podcast (职言职语): https://www.xiaoyuzhoufm.com/podcast/6513b5a6c04e13f4b5cad812
+- Chinese Homepage: /index.html
+- English Homepage: /en.html
+- Agent Protocol Page: /for-agents.html
